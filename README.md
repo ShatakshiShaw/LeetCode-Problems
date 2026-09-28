@@ -47,9 +47,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0225-implement-stack-using-queues) |
 | [1096-brace-expansion-ii](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/1096-brace-expansion-ii) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [1096-brace-expansion-ii](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/1096-brace-expansion-ii) |
+## Design
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0225-implement-stack-using-queues) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
