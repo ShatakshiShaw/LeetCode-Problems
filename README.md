@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0735-asteroid-collision) |
 | [3498-reverse-degree-of-a-string](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/3498-reverse-degree-of-a-string) |
 ## Array
 |  |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0503-next-greater-element-ii) |
+| [0735-asteroid-collision](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0735-asteroid-collision) |
 | [0907-sum-of-subarray-minimums](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0907-sum-of-subarray-minimums) |
 | [2104-sum-of-subarray-ranges](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/2104-sum-of-subarray-ranges) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0503-next-greater-element-ii) |
+| [0735-asteroid-collision](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0735-asteroid-collision) |
 | [0856-score-of-parentheses](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0856-score-of-parentheses) |
 | [0907-sum-of-subarray-minimums](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0907-sum-of-subarray-minimums) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
