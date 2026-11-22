@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1096-brace-expansion-ii](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
+| [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3498-reverse-degree-of-a-string](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/3498-reverse-degree-of-a-string) |
 ## Greedy
 |  |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0042-trapping-rain-water) |
+| [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -133,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0085-maximal-rectangle) |
 | [0907-sum-of-subarray-minimums](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0907-sum-of-subarray-minimums) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 ## Binary Indexed Tree
 |  |
 | ------- |
