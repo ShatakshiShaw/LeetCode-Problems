@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0226-invert-binary-tree) |
+| [0617-merge-two-binary-trees](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0617-merge-two-binary-trees) |
 | [1096-brace-expansion-ii](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0100-same-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0226-invert-binary-tree) |
+| [0617-merge-two-binary-trees](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0617-merge-two-binary-trees) |
 | [1202-smallest-string-with-swaps](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Union-Find
@@ -236,10 +238,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0100-same-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0226-invert-binary-tree) |
+| [0617-merge-two-binary-trees](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0617-merge-two-binary-trees) |
 ## Binary Tree
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0100-same-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0226-invert-binary-tree) |
+| [0617-merge-two-binary-trees](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0617-merge-two-binary-trees) |
 <!---LeetCode Topics End-->
