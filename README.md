@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0226-invert-binary-tree) |
 | [1096-brace-expansion-ii](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/1202-smallest-string-with-swaps) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0226-invert-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -229,9 +231,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0226-invert-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0226-invert-binary-tree) |
 <!---LeetCode Topics End-->
