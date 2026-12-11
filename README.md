@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0042-trapping-rain-water) |
 | [0085-maximal-rectangle](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0085-maximal-rectangle) |
+| [0145-binary-tree-postorder-traversal](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0232-implement-queue-using-stacks) |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0100-same-tree) |
+| [0145-binary-tree-postorder-traversal](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0226-invert-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -232,10 +234,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0100-same-tree) |
+| [0145-binary-tree-postorder-traversal](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0226-invert-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0100-same-tree) |
+| [0145-binary-tree-postorder-traversal](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/ShatakshiShaw/LeetCode-Problems/tree/master/0226-invert-binary-tree) |
 <!---LeetCode Topics End-->
